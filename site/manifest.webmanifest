@@ -1,0 +1,16 @@
+{
+  "name": "Bramblebridge · Lang Systems Arcade",
+  "short_name": "Bramblebridge",
+  "description": "Build woodland crossings to bring three travellers home before the flood.",
+  "display": "standalone",
+  "orientation": "landscape",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "background_color": "#133936",
+  "theme_color": "#133936",
+  "icons": [
+    {"src":"./icons/192.png","sizes":"192x192","type":"image/png"},
+    {"src":"./icons/512.png","sizes":"512x512","type":"image/png"}
+  ]
+}

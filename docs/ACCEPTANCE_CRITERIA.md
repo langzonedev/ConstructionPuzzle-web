@@ -1,6 +1,6 @@
 # Construction Puzzle — acceptance criteria
 
-**Document status:** preliminary implementation reference. **Every check below is proposed and NOT RUN.** This document is not evidence of a working build, completed testing, or release readiness.
+The tables preserve the initial acceptance baseline. For the current candidate, see [test coverage and outstanding device checks](../README.md#verification-and-distribution). Physical device and human playtests remain open.
 
 The first playable is a landscape, one-screen construction puzzle. Three autonomous pack creatures travel in a known order while water rises. The player places decks and braces, reclaims cleared crossings, and operates one authored load-driven hinged platform and latch. Two load classes, light and hauler, share the same initial base walking speed. Overtaking and procedural behaviour are outside this slice.
 

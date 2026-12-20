@@ -1,6 +1,8 @@
 # Browser release contract
 
-**Status:** proposed distribution contract v0.1. No deployable application, release manifest, build pipeline or hosting configuration exists yet.
+**Candidate status** · The browser runtime is in [site](../site/). The [manifest](../site/release.json) records the original contract revision. See the [release notes](../README.md) for test coverage. Production hosting is separate.
+
+Format 1 identifies the game, version, unique build, UTC build time, save schema, level set and contract revision. The sha256 object covers all runtime files except the release metadata and worker. The worker checks these files and the release metadata during installation. Serve the files unchanged, including line endings.
 
 ## Repository responsibilities
 

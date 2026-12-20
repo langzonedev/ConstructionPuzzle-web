@@ -1,6 +1,6 @@
 # Construction Puzzle — UX and art direction
 
-**Status:** proposed direction for the first playable. No artwork, animation, usability result or device validation is implied by this document.
+This is the initial interaction and art direction for [Bramblebridge](../README.md). Human testing is still needed to assess feel and legibility.
 
 ## Experience to build
 

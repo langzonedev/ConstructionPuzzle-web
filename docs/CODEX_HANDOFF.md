@@ -1,6 +1,6 @@
 # Codex companion handoff
 
-**Current state:** public documentation only. The first playable is not implemented or deployed.
+This is the original planning handoff. For the current candidate, see [the game and release notes](../README.md).
 
 The primary implementation task belongs in the private `ConstructionPuzzle` authoring repository. Start with its `AGENTS.md` and `docs/CODEX_HANDOFF.md`. This repository supplies the public brief, interaction/art requirements, acceptance contract and browser distribution boundary.
 

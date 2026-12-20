@@ -1,6 +1,6 @@
 # Construction Puzzle — project brief
 
-Status: proposed game design and public project documentation. No playable application or release is supplied by this document.
+This is the initial design for [Bramblebridge](../README.md). The playtest candidate is in [site/](../site/).
 
 Date: 20 December 2026.
 

@@ -1,25 +1,35 @@
-# ConstructionPuzzle-web
+# Bramblebridge · Lang Systems Arcade
 
-The public companion for **Construction Puzzle**, a proposed Lang Systems Arcade construction and rescue game.
+Build a route home for three woodland travellers before the flood reaches them. The four puzzles take the caravan from a sunlit valley to a moonlit drawbridge.
 
-**Status — 20 December 2026:** preliminary design and implementation contracts. A playable browser build has not been added or deployed. The name is a working title.
+**Playtest candidate 0.1.0** · [Build 0.1.0-34a19e470fe6](site/release.json) · 20 December 2026. This repository contains the complete static PWA in [site/](site/). There is no production URL in this handoff.
 
-## The proposed experience
+## Try it locally
 
-Build and strengthen crossings while a small caravan travels toward shelter ahead of rising water. Reclaim cleared structures to keep building ahead, and use different traveller loads to solve mechanical puzzles.
+From the repository directory, serve only `site/` over local HTTP. With Python 3 installed, run the following command and open [the game](http://127.0.0.1:4173/).
 
-The first playable is planned as four compact rooms: a simple crossing, a heavier load, two gaps sharing one construction kit, and a load-operated platform with a latch.
+```sh
+python -m http.server 4173 --bind 127.0.0.1 --directory site
+```
 
-## Project documents
+Landscape works best. The gear menu reports when offline play is ready. Installation requires browser support and a secure origin such as HTTPS or loopback. Close all game windows to activate an available update. Completed rooms, optional golden acorns and preferences are saved on this browser when storage is available. Reloading starts a fresh attempt.
 
-- [Public project brief](docs/PROJECT_BRIEF.md)
-- [Interaction and art direction](docs/UX_AND_ART_DIRECTION.md)
-- [Acceptance criteria](docs/ACCEPTANCE_CRITERIA.md)
-- [Browser release contract](docs/RELEASE_CONTRACT.md)
-- [Codex companion handoff](docs/CODEX_HANDOFF.md)
+## Play
 
-## Repository role
+| Action | Touch or mouse | Keyboard |
+| --- | --- | --- |
+| Start, pause, resume | Go! or pause control | Space |
+| Build | Pick Deck or Brace. Drag between pins or tap a gap to preview and tap again to confirm. | 1 or 2, arrows to choose a gap, Enter twice |
+| Recover the kit | Choose Reclaim and tap an empty span | 3, arrows, Enter |
+| Cancel or undo | Tap away from the preview or use Undo | Esc or Z |
+| Secure the drawbridge | Tap Latch once docked | L |
 
-This repository holds public project requirements and the eventual approved browser distribution. Authored application source, development tests, working assets and build tooling are maintained in the private companion. A released browser build must run without access to that repository or any private service.
+The small numbers on the portraits show weight. An overloaded deck gives a short warning. You can add a brace even while someone is crossing. Relaxed mode lets you build while paused and keeps every unlock. The trail menu lets you replay completed rooms.
 
-The proposed distribution directory is `site/`; it does not exist yet. There is currently no install, build, test or deployment command to run here. Runtime and publication evidence will be recorded when implementation produces a candidate.
+## Verification and distribution
+
+The candidate has been exercised in desktop browsers with mouse, keyboard and emulated touch. Automated checks covered the four rescues, offline restart, local saves, interruption and update handling. Physical touch, home-screen installation and first-time player feedback still need human testing.
+
+All browser assets are self-contained. For hosting, serve the contents of `site/` unchanged, preserve relative paths and use a trailing slash at the game root. The service worker checks asset hashes before accepting a revision. [Credits and font licences](site/credits.txt) ship with the game.
+
+[Game brief](docs/PROJECT_BRIEF.md) · [Interaction and art direction](docs/UX_AND_ART_DIRECTION.md) · [Acceptance contract](docs/ACCEPTANCE_CRITERIA.md) · [Release contract](docs/RELEASE_CONTRACT.md)
