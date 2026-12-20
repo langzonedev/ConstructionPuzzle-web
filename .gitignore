@@ -1,0 +1,9 @@
+# Local review tooling and machine configuration.
+node_modules/
+.cache/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Approved runtime output under site/ is intentionally tracked when created.
