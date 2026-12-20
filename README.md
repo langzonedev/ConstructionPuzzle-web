@@ -1,8 +1,10 @@
 # Bramblebridge · Lang Systems Arcade
 
+**[Play Bramblebridge on GitHub Pages](https://langzonedev.github.io/ConstructionPuzzle-web/site/)** · On a phone or tablet, turn your device sideways and tap **Go!**
+
 Build a route home for three woodland travellers before the flood reaches them. The four puzzles take the caravan from a sunlit valley to a moonlit drawbridge.
 
-**Playtest candidate 0.1.0** · [Build 0.1.0-34a19e470fe6](site/release.json) · 20 December 2026. This repository contains the complete static PWA in [site/](site/). There is no production URL in this handoff.
+**Playtest candidate 0.1.0** · [Build 0.1.0-34a19e470fe6](site/release.json) · 20 December 2026. This repository contains the complete static PWA in [site/](site/).
 
 ## Try it locally
 
