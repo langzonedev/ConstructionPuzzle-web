@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-    <meta name="theme-color" content="#133936" />
+    <meta name="theme-color" content="#0b151b" />
     <title>Bramblebridge · Lang Systems Arcade</title>
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./icons/180.png" />
@@ -26,15 +26,19 @@
       </div>
       <div id="splash">
         <div class="brand">Lang Systems Arcade</div>
-        <img src="./assets/title.webp" alt="Bramblebridge" />
+        <h1>Bramble<span>bridge</span></h1>
       </div>
       <header>
-        <button id="map" class="timber" aria-label="Choose crossing">
+        <button id="map" aria-label="Choose crossing">
           <span data-icon="map"></span>
           <span><small id="number"></small><b id="level"></b></span>
           <span data-icon="down"></span>
         </button>
         <div class="row">
+          <div id="clock">
+            <span data-icon="flood"></span><span data-icon="lava"></span>
+            <div><small id="hazard"></small><b id="time"></b></div>
+          </div>
           <button id="mute" class="round" aria-label="Mute sound"></button>
           <button id="settings" class="round" data-icon="settings" aria-label="Settings and help"></button>
           <button id="pause" class="round" data-icon="pause" aria-label="Pause"></button>
@@ -43,6 +47,7 @@
       <section id="instructions">
         <h2 id="status"></h2>
         <div id="hint" role="status"></div>
+        <div id="objective"><span data-icon="acorn"></span><span id="brief"></span></div>
         <div class="row" id="actions">
           <button id="retry"><span data-icon="retry"></span>Restart</button>
           <button id="resume" class="primary"><span data-icon="play"></span>Resume</button>
@@ -58,13 +63,13 @@
           <button id="reclaim" class="kit"><span data-icon="reclaim"></span>Reclaim</button>
           <button id="undo" class="kit"><span data-icon="undo"></span>Undo</button>
         </div>
-        <button id="go" class="primary"><span data-icon="play"></span>Go!</button>
+        <button id="go" class="primary"><span data-icon="play"></span>Go</button>
         <button id="fast"><span data-icon="fast"></span><span id="rate">1×</span></button>
         <div id="party" aria-label="Travellers"><canvas width="444" height="168"></canvas></div>
       </footer>
       <dialog id="dialog" aria-labelledby="title">
         <div class="row">
-          <h2 id="title">Trail guide</h2>
+          <h2 id="title">Field guide</h2>
           <button id="close" data-icon="close" class="round" aria-label="Close"></button>
         </div>
         <div id="options">
@@ -74,29 +79,35 @@
             ><input id="relaxed" type="checkbox"
           /></label>
           <label
-            ><span>Reduce motion<small>Less water movement and fewer effects.</small></span
+            ><span>Reduce motion<small>Reduce weather and particle effects.</small></span
             ><input id="motion" type="checkbox"
           /></label>
           <details>
             <summary>How to play</summary>
             <p>
-              Press Go! to start the caravan and the flood. Pick a tool, then drag between gold pins or tap a
-              gap to preview and tap again to build.
+              Press Go to start the crossing. Drag between the lit pins, or tap a gap once to preview and
+              again to build. Get all three animals to the shelter before the flood or lava reaches their
+              feet.
             </p>
             <p>
-              The badger weighs two, the others one each. The numbers under a deck show its load and limit. A
-              brace adds three to the limit. Fit it even as they cross.
+              At a missing span or closed gate, the lead animal starts losing its grip. Secure the route
+              before the countdown runs out. On a hinged bridge, wait for the bear to lower it, then press
+              Latch.
             </p>
             <p>
-              Reclaim returns an empty crossing to your kit in one tap. Undo reverses a safe edit. Neither
-              turns back time. The arrows beside the portraits switch between normal and double speed.
+              A bear weighs two. A fox or wolf weighs one. The gauge below a deck shows load and capacity. If
+              it buckles, add a brace within 2.4 seconds to raise capacity by three.
             </p>
             <p>
-              On the drawbridge, wait for the badger to lower the deck, then tap Latch. Everyone must get
-              home.
+              Over lava, a deck starts burning the moment you place it. The flame gauge counts down until the
+              last animal crosses. Time your build so the deck lasts.
             </p>
             <p>
-              Use 1, 2, 3 for deck, brace and reclaim. Arrows pick the gap. Enter previews and confirms. Z
+              Select Reclaim and tap an empty deck to recover it and its brace. Undo reverses a safe edit.
+              Neither rewinds the clock. Use 1× to double the pace.
+            </p>
+            <p>
+              Use 1, 2, 3 for deck, brace and reclaim. Arrows pick a gap. Enter previews and confirms. Z
               undoes, L latches, Space starts or pauses, Esc cancels a preview.
             </p>
           </details>
@@ -109,10 +120,10 @@
         <div id="levels"></div>
       </dialog>
       <div id="portrait">
-        <img src="./assets/title.webp" alt="Bramblebridge" /><span data-icon="rotate"></span>Turn your device
-        sideways to play
+        <strong>Bramble<span>bridge</span></strong
+        ><span data-icon="rotate"></span>Turn your device sideways to play
       </div>
-      <div id="loading" role="alert">Opening the trail…</div>
+      <div id="loading" role="alert">Loading Bramblebridge…</div>
     </main>
     <noscript>Enable JavaScript to play Bramblebridge.</noscript>
   </body>
